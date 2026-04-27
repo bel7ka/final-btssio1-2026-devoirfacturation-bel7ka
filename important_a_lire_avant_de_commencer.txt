@@ -1,0 +1,26 @@
+Bonjour,
+
+Suite aux difficultés rencontrées avec GitHub Classroom, le rendu du devoir se fera finalement via Dropbox, au lien suivant :
+https://www.dropbox.com/request/kpgyhS4QaFaOskGIr9IY
+
+Le sujet du projet C# reste disponible sur Pronote, ainsi que sur Teams dans :
+dev / chapitre 16 / devoir-récap
+
+Consignes de rendu :
+- réalisez le projet sur votre compte GitHub personnel ;
+- créez un dépôt public pour ce travail ;
+- faites des commits réguliers tout au long du projet ;
+- respectez bien les différentes étapes demandées dans le sujet ;
+- déposez uniquement un fichier texte contenant le lien vers votre dépôt GitHub ;
+- ce fichier texte devra être nommé : nom_prenom.txt
+
+Je n’accepte pas d’archive zip ni de dossier complet déposé sur Dropbox. Seul le fichier texte contenant le lien vers votre dépôt sera pris en compte.
+
+Il est essentiel que votre dépôt contienne un historique de commits clair et progressif, afin que je puisse vérifier votre avancement et voir que le projet a bien été réalisé en respectant les différentes étapes demandées.
+
+Attention : le travail est assez long et ne peut pas être réalisé correctement à la dernière minute, au risque de ne pas être terminé.
+
+Date limite de rendu : 27/04/2026 au plus tard.
+Tout travail non rendu à cette date sera noté 0.
+
+L’absence d’accès à GitHub Classroom ne constitue donc plus un empêchement pour réaliser et rendre le devoir.
